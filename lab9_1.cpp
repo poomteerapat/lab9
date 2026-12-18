@@ -11,6 +11,5 @@ int main()
   if (rank == 'S' or rank =='A' or rank =='B') cout << "You have received 1 gems.\n";
   if (rank == 'S' or rank =='A' or rank =='B' or rank =='C') cout << "You have received 2000 coins.\n";
   if (rank == 'S' or rank =='A' or rank =='B' or rank =='C' or rank =='D') cout << "You have received very KAK items.\n";
-  else 
   return 0;
 }
